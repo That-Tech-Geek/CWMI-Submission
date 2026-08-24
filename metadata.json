@@ -1,0 +1,6 @@
+{
+  "name": "EPFO Direct",
+  "description": "Deterministic, local-first EPFO PF withdrawal eligibility calculator, claim engine, and audit verification app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
