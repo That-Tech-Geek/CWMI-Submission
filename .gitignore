@@ -16,3 +16,7 @@
 local.properties
 .env
 debug.keystore
+
+# Web (React) app
+web/node_modules
+web/dist
